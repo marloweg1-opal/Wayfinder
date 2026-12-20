@@ -25,9 +25,9 @@ These are design responsibilities, not claims that every behavior is fully imple
 
 ## Why it matters
 
-A customer implementing unfamiliar software, an employee joining an organization or a colleague learning to use AI should be able to identify what they already know, understand what is required, reach appropriate assistance and become increasingly confident in independent judgment. The organization must also be ready to receive them.
+A customer implementing unfamiliar software, an employee joining an organization or a colleague learning to use AI should be able to identify what they already know, understand what is required, reach appropriate assistance and become increasingly confident in independent judgment. The organization must also be ready to receive them. Wayfinder asks whether it understands their knowledge, intentions, strengths, circumstances and accessibility needs, and whether its own processes are legible enough for them to participate. The point is not simply adoption, but sustainable organizational capacity.
 
-For example, a prospective employee can surface an inaccessible procedure or unclear policy without being classified as unprepared. An experienced participant can bypass redundant instruction. Someone with emerging expertise may choose a development opportunity without being automatically assigned additional duties. These illustrate the architecture's intended outcomes, not a live product demonstration.
+For example, a prospective employee can surface an inaccessible procedure or unclear policy without being classified as unprepared. An experienced participant can bypass redundant instruction. Someone with emerging expertise may choose a development opportunity without being automatically assigned additional duties. An organization might discover potential educators, implementation specialists, advocates and leaders among the people adopting a new technology. These illustrate the architecture's intended outcomes, not a live product demonstration.
 
 ## Current evidence and release status
 
@@ -40,11 +40,11 @@ For example, a prospective employee can surface an inaccessible procedure or unc
 
 The demonstrations do not establish live multi-agent collaboration, external deployment, universal accessibility or independent practical competence. Implementation packages remain withheld while architectural gaps are reviewed and corrective implementation is gated by independent evaluation and separate authorization.
 
-See [architecture](docs/ARCHITECTURE.md), [governance](docs/GOVERNANCE.md) and [development and evaluation status](docs/STATUS.md).
+See [architecture](docs/ARCHITECTURE.md), [governance](docs/GOVERNANCE.md), [development and evaluation status](docs/STATUS.md), and the [professional case study](docs/CASE_STUDY.md).
 
 ## Professional context
 
-Wayfinder was conceived and directed by **Marlowe Fitzgerald Gilmore Jr. (Junior)**, drawing on interdisciplinary experience in education, retail management, human services and independent AI research. AI collaborators contributed to design synthesis, implementation, testing and evaluation. The project demonstrates an approach to technology adoption that connects human needs, organizational practices, implementation evidence and accountable governance.
+Wayfinder was conceived and directed by **Marlowe Fitzgerald Gilmore Jr. (Junior)**, drawing on interdisciplinary experience in education, retail management, human services and independent AI research. AI collaborators contributed to design synthesis, implementation, testing and evaluation. The project demonstrates an approach to technology adoption that connects human needs, organizational practices, implementation evidence and accountable governance. Read the [professional case study](docs/CASE_STUDY.md) for its connection to Junior's experience and the practical implications for organizational adoption.
 
 Related work: [Journey](https://github.com/marloweg1-opal/Journey), an AI-assisted Windows stewardship project; [GitHub portfolio](https://github.com/marloweg1-opal) and [LinkedIn](https://www.linkedin.com/in/marlowe-gilmore-jr-781636305/).
 
